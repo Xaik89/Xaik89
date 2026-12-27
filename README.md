@@ -2,7 +2,9 @@
 
 I work on deep learning and the infrastructure behind it. At Intel, I built simulators to study how reduced precision affects neural network training. Later, as Head of AI at Edgify, I led a team working on computer vision for retail, including product recognition and tracking.
 
-I’ve trained vision-language models and fine-tuned language models with PPO and GRPO. Today I work on tabular foundation models, GPU infrastructure and tools that help researchers run and compare experiments. I write most of my code in **Python**. I’ve also worked in C++ and TypeScript.
+I’ve trained vision-language models and fine-tuned language models with PPO and GRPO. Today I’m building an automated research platform for tabular foundation models. I design workflows where AI agents plan experiments, run them on GPU clusters and use the results to decide what to try next. I also build agent workflows for data preprocessing and evaluate them against fixed benchmarks.
+
+I write most of my code in **Python**. I’ve also worked in C++ and TypeScript.
 
 ## Poker AI Lab
 
