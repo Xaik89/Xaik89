@@ -12,7 +12,7 @@ I used to play poker professionally. I came back to the game as a hobby, this ti
 
 We built a reinforcement learning environment and an evaluation setup that lets two versions of an agent play the same deals. We also change the opponents to see which improvements carry over.
 
-[Research and results](https://github.com/Xaik89/poker-ai-showcase#selected-results) · [Run the examples](https://github.com/Xaik89/poker-ai-showcase/tree/main/examples) · [Read the tests](https://github.com/Xaik89/poker-ai-showcase/blob/main/examples/test_lab.py)
+[Run the RL environment](https://github.com/Xaik89/poker-ai-showcase#run-an-episode) · [Evaluation protocol](https://github.com/Xaik89/poker-ai-showcase/blob/main/docs/protocol.md) · [Tests](https://github.com/Xaik89/poker-ai-showcase/tree/main/tests) · [Research results](https://github.com/Xaik89/poker-ai-showcase#selected-results)
 
 ## Selected engineering work
 
