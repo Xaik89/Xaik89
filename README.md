@@ -14,6 +14,8 @@ We built a reinforcement learning environment and an evaluation setup that lets 
 
 ## Selected engineering work
 
+**[Stock Agent Validation](https://github.com/Xaik89/stock-agent-validation)** reproduces a backtesting bug with synthetic data. A delayed correction lifts apparent accuracy from 52.9% to 88.2%. Replaying each decision with the data available at the time exposes the leak.
+
 **[Node9](https://github.com/node9-ai/node9-proxy)** controls which actions AI coding agents can take. [My TypeScript contribution](https://github.com/node9-ai/node9-proxy/pull/92) checks whether an installed skill has changed since Node9 first recorded it. Teams can choose to warn the user or block the action.
 
 **[ML pipelines on GCP](https://github.com/Xaik89/mlops-gcp)** covers training orchestration with Airflow, experiment tracking with MLflow and deployment on Google Kubernetes Engine.
