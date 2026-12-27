@@ -1,18 +1,21 @@
 # Andrey Khaykin · AI Research Engineer
 
-I build systems for training, serving and evaluating ML models. My favorite question is **what would convince us that a new agent is actually better?**
+I work on deep learning and the infrastructure behind it. At Intel, I built simulators to study how reduced precision affects neural network training. Later, as Head of AI at Edgify, I led a team working on computer vision for retail, including product recognition and tracking.
 
-In [Poker AI Lab](https://github.com/Xaik89/poker-ai-showcase#selected-results), a search policy performed well against one opponent. Against a player who called too often, turning on search **cost 6.92 big blinds per 100 hands** compared with the same policy without search. The standard error was 1.93 bb/100.
+I’ve trained vision-language models and fine-tuned language models with PPO and GRPO. Today I work on tabular foundation models, GPU infrastructure and tools that help researchers run and compare experiments. I write most of my code in **Python**. I’ve also worked in C++ and TypeScript.
 
-**Try it locally** · [Compare agents on paired cases](https://github.com/Xaik89/poker-ai-showcase/tree/main/examples) · [Train and test a Kuhn poker policy](https://github.com/Xaik89/poker-ai-showcase/blob/main/examples/kuhn.py) · [Inspect the tests](https://github.com/Xaik89/poker-ai-showcase/blob/main/examples/test_lab.py)
+## Poker AI Lab
 
-## Selected work
+I used to play poker professionally. I came back to the game as a hobby, this time to study how agents learn to play. I’m leading a research project and working with co-authors on a paper about training a single agent to play heads-up, six-max cash games and tournaments.
 
-| Project | Where to start |
-| --- | --- |
-| [Poker AI Lab](https://github.com/Xaik89/poker-ai-showcase) | Paired experiments, uncertainty estimates and negative results in imperfect-information games. |
-| [Node9](https://github.com/node9-ai/node9-proxy/pull/92) · TypeScript | My contribution detects changes to installed agent skills and lets teams warn or block on drift. The PR includes unit and integration tests. |
-| [ML pipelines on GCP](https://github.com/Xaik89/mlops-gcp) | Follow a model from an Airflow training pipeline and MLflow tracking to deployment on GKE. |
-| [Triton on Minikube](https://github.com/Xaik89/triton-fullstack-minikube) | Trace an image request through FastAPI to Triton and inspect serving metrics in Prometheus and Grafana. |
+We built a reinforcement learning environment and an evaluation setup that lets two versions of an agent play the same deals. We also change the opponents to see which improvements carry over.
 
-Previously at Intel and NVIDIA. I work mainly in Python, C++ and TypeScript.
+[Research and results](https://github.com/Xaik89/poker-ai-showcase#selected-results) · [Run the examples](https://github.com/Xaik89/poker-ai-showcase/tree/main/examples) · [Read the tests](https://github.com/Xaik89/poker-ai-showcase/blob/main/examples/test_lab.py)
+
+## Selected engineering work
+
+**[Node9](https://github.com/node9-ai/node9-proxy)** controls which actions AI coding agents can take. [My TypeScript contribution](https://github.com/node9-ai/node9-proxy/pull/92) checks whether an installed skill has changed since Node9 first recorded it. Teams can choose to warn the user or block the action.
+
+**[ML pipelines on GCP](https://github.com/Xaik89/mlops-gcp)** covers training orchestration with Airflow, experiment tracking with MLflow and deployment on Google Kubernetes Engine.
+
+**[Triton on Minikube](https://github.com/Xaik89/triton-fullstack-minikube)** shows how to serve an object detection model through FastAPI and NVIDIA Triton, then inspect request metrics in Prometheus and Grafana.
