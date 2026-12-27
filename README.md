@@ -4,6 +4,8 @@ I build systems for training, serving and evaluating ML models. My favorite ques
 
 In [Poker AI Lab](https://github.com/Xaik89/poker-ai-showcase#selected-results), a search policy performed well against one opponent. Against a player who called too often, turning on search **cost 6.92 big blinds per 100 hands** compared with the same policy without search. The standard error was 1.93 bb/100.
 
+**Try it locally** · [Compare agents on paired cases](https://github.com/Xaik89/poker-ai-showcase/tree/main/examples) · [Train and test a Kuhn poker policy](https://github.com/Xaik89/poker-ai-showcase/blob/main/examples/kuhn.py) · [Inspect the tests](https://github.com/Xaik89/poker-ai-showcase/blob/main/examples/test_lab.py)
+
 ## Selected work
 
 | Project | Where to start |
