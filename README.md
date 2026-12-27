@@ -16,7 +16,7 @@ We built a reinforcement learning environment and an evaluation setup that lets 
 
 ## Selected engineering work
 
-**[Stock Agent Validation](https://github.com/Xaik89/stock-agent-validation)** reproduces a backtesting bug with synthetic data. A delayed correction lifts apparent accuracy from 52.9% to 88.2%. Replaying each decision with the data available at the time exposes the leak.
+**[Stock Agent Validation](https://github.com/Xaik89/stock-agent-validation)** is the backtesting and validation framework I extracted from my stock research platform. It simulates execution costs, reconstructs trades and checks for data leakage and overfitting. [The example run](https://github.com/Xaik89/stock-agent-validation/blob/main/validation_lab/demo.py) compares eight synthetic portfolios across five held-out periods.
 
 **[Node9](https://github.com/node9-ai/node9-proxy)** controls which actions AI coding agents can take. [My TypeScript contribution](https://github.com/node9-ai/node9-proxy/pull/92) checks whether an installed skill has changed since Node9 first recorded it. Teams can choose to warn the user or block the action.
 
